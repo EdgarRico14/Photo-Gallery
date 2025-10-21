@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Photo Gallery</title>
+	<link rel="stylesheet" href="css/gallery.css">
+	<link rel="icon" type="image/png" href="images/leo-in-my-hand.jpg">
+
+</head>
+<body onload="randomize()">
+	<h1>Photo Gallery from Leo</h1>
+	<div id = "image">
+		Hover over an image below to display here.
+	</div>
+	
+	<div class = "flex">
+		<img alt = "Leo Getting Mad" src = "images/leo-getting-mad.jpg" onmouseover = "upDate(this)" onfocus="upDate(this)" onmouseout = "unDo()" onblur="unDo()">
+
+		<img alt = "Leo Into a Frog" src = "images/leo-into-a-frog.jpg" onmouseover = "upDate(this)" onfocus="upDate(this)" onmouseout = "unDo()" onblur="unDo()">
+
+		<img alt = "Leo Surprised" src = "images/leo-surprised.jpg" onmouseover = "upDate(this)" onfocus="upDate(this)" onmouseout = "unDo()" onblur="unDo()">
+
+		<img alt = "Leo in His Wheel" src = "images/leo-in-his-wheel.jpg" onmouseover = "upDate(this)" onfocus="upDate(this)" onmouseout = "unDo()" onblur="unDo()">
+
+		<img alt = "Leo in My Hand" src = "images/leo-in-my-hand.jpg" onmouseover = "upDate(this)" onmouseover = "upDate(this)" onfocus="upDate(this)" onmouseout = "unDo()" onblur="unDo()">
+
+		<img alt = "Leo Bored" src = "images/leo-bored.jpg" onmouseover = "upDate(this)" onfocus="upDate(this)" onmouseout = "unDo()" onblur="unDo()">
+	</div>
+	<footer>
+		<p>This Website has many pictures of Leo, they change when the page is refreshed.</p>
+	</footer>
+
+	<script src = "js/gallery.js"></script>
+</body>
+</html>
